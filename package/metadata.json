@@ -1,0 +1,25 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "zcs@local",
+                "Name": "zcs"
+            },
+            {
+                "Name": "Qwen4"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Panel monitor for the Strata inference server: GPU/CPU/RAM and tok/s from an HTTP metrics endpoint",
+        "Description[zh_CN]": "Strata 推理服务器面板监控：通过 HTTP metrics 端点显示 GPU/CPU/内存 与 tok/s",
+        "Icon": "utilities-system-monitor",
+        "Id": "com.zcs.strata-monitor",
+        "Name": "Strata Monitor",
+        "Name[zh_CN]": "Strata 监控",
+        "Version": "1.1",
+        "Website": "",
+        "License": "MIT"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "KPackageStructure": "Plasma/Applet"
+}
